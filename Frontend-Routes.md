@@ -29,3 +29,8 @@ This page will display all groups in a specific location. Logged in users will b
   * `GET /groups`
   * `GET /groups/new`
   * `POST /groups/new`
+***
+
+## `/groups/:id`
+***
+This page will display a specific group page with all of its members, events, and owner. A logged in user that owns the page can create and update an 'about' section, add events 

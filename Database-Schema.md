@@ -1,5 +1,4 @@
-![QuestUpSchemaV1](https://user-images.githubusercontent.com/73559203/112870508-24ebbd00-9073-11eb-9966-9f546b0bbeab.PNG)
-
+![questUpSchemaV2](https://user-images.githubusercontent.com/73559203/112909980-4b2b5000-90a7-11eb-804d-c10fe35f69cd.PNG)
 
 
 ***

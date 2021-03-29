@@ -1,8 +1,58 @@
 #User-facing web pages
 
-  * `home page`
-  * `groups page`
-  * `events page`
+  # `home page`
+***
+  * navbar
+  * search bar
+  * group info
+  * event info
+***
+  
+  # `groups page`
+***
+  * navbar
+  * search bar
+  * group info
+  * list of groups
+  * calendar 
+***
+
+  # `events page`
+***
+  * navbar
+  * search bar
+  * event info
+  * list of events
+
+  # `profile page`
+***
+  * navbar
+  * search bar
+  * user's groups
+  * user's events
+  * user info
+  
+
+# API routes
+***
+  * group routes
+    * `/groups`
+      * GET: get a list of groups
+      * POST: create a group
+    * `/groups/:id`
+      * PUT: update a group
+      * DELETE: delete a group
+  * event routes
+    * `/events`
+      * GET: get a list of events
+      * POST: create an event
+    * `/events/:id`
+      * PUT: update an event
+      * DELETE: delete an event
+  * user routes
+  * session routes
+  * member routes
+  * rsvp routes
 
 ## `/login`
 ***

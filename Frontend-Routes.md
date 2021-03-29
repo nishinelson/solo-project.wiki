@@ -1,8 +1,8 @@
 #User-facing web pages
 
-home page
-groups page
-events page
+  * `home page`
+  * `groups page`
+  * `events page`
 
 ## `/login`
 ***

@@ -50,9 +50,16 @@
       * PUT: update an event
       * DELETE: delete an event
   * user routes
+    * `/users`
+      * POST: create user
   * session routes
+    * `/session`
+      * GET: restore user
+      * POST: login user
+      * DELETE: logout user
   * member routes
   * rsvp routes
+
 
 ## `/login`
 ***

@@ -11,7 +11,10 @@
 Column Name | Data Type | Details
 --------|--------|--------
 `id` | int | primary key, not null
+firstName | string | not null
+lastName | string | not null
 userName | string | not null, unique
+avatarUrl | string | 
 email | string | not null, unique
 hashedPassword | string | not null
 createdAt | timestamp | not null
@@ -23,14 +26,14 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 name | text | not null
 about | text | not null
-calendar | calendar | not null
+imageUrl | text | not null
 userId | int | not null, foreign key 
 createdAt | timestamp | not null
 updatedAt | timestamp| not null
 
 * `userId` references `users` table
 
-## `Memebers`
+## `Members`
 Column Name | Data Type | Details
 --------|--------|--------
 userId | int | not null, foreign key
@@ -47,8 +50,11 @@ Column Name | Data Type | Details
 `id` | int | primary key, not null
 name | text | not null
 details | text | not null
-date | text | not null
-location | text | not null
+imageUrl | text | not null
+date | datetime | not null
+city | text | 
+state | text | 
+address | text | 
 userId | int | not null, foreign key 
 groupId | int | not null, foreign key
 createdAt | timestamp | not null
@@ -56,3 +62,14 @@ updatedAt | timestamp| not null
 
 *`userId` references `users` table
 *`groupId` references `group` table
+
+## `Attendees`
+Column Name | Data Type | Details
+--------|--------|--------
+userId | int | not null, foreign key
+groupId | int | not null, foreign key
+createdAt | timestamp | not null
+updatedAt | timestamp| not null
+
+*`userId` references `users` table
+*`eventId` references `group` table

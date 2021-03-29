@@ -1,4 +1,8 @@
-#User-facing routes
+#User-facing web pages
+
+home page
+groups page
+events page
 
 ## `/login`
 ***
@@ -23,7 +27,7 @@ This page will display buttons linked to the groups page and events page.  All u
   * `GET /`
 ***
 
-## `/groups
+## `groups page`
 ***
 This page will display all groups in a specific location. Logged in users will be able to create new groups.
   * `GET /groups`

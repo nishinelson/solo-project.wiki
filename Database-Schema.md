@@ -31,6 +31,8 @@ updatedAt | timestamp| not null
 * `userId` references `users` table
 
 ## `Events`
+Column Name | Data Type | Details
+--------|--------|--------
 `id` | int | primary key, not null
 name | text | not null
 details | text | not null

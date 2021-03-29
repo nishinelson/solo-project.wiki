@@ -30,6 +30,17 @@ updatedAt | timestamp| not null
 
 * `userId` references `users` table
 
+## `Memebers`
+Column Name | Data Type | Details
+--------|--------|--------
+userId | int | not null, foreign key
+groupId | int | not null, foreign key
+createdAt | timestamp | not null
+updatedAt | timestamp| not null
+
+*`userId` references `users` table
+*`groupId` references `group` table
+
 ## `Events`
 Column Name | Data Type | Details
 --------|--------|--------

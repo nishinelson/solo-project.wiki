@@ -29,3 +29,21 @@
      * While on any page of the site:
         * I can easily logout and be redirected back to the home page.
              * So that I can easily log out and keep my information secure.
+
+# Groups
+  ### Create Groups
+ * As a logged in user, I want to be able to create new groups.
+     * When I'm on the `/Groups/new` page:
+        * I can write a description, set a location, and submit a new group.
+           * So that I can form a group for people of similar interests in my area to join and attend events.
+
+ ### Viewing Groups
+  * As a logged in or logged out user, I want to be able to view all groups in a selected area.
+     * When I'm on the `/groups` page:
+        * I can view all groups in a selected area.
+             * So that I can browse through other users Cocktail-Qs.
+  * As a logged in or logged out user, I want to be able to be able to view a specific group along with its events and members.
+    * When I'm on the `/groups/:id` page:
+      * I can view the details of a group page along with its events and members.
+        * so that I can look for groups that have similar interests as myself.
+  * As a logged in or logged out user, I want to be able to join a group that has similar 
